@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Traductor Word - prueba</title>
+  </head>
+  <body>
+    <h1>Sube un Documento en inglés y te descargare la versión en español</h1>
+
+    {% if mensaje %}
+    <p style="color: red">{{ mensaje }}</p>
+    {% endif %}
+
+    <form method="post" enctype="multipart/form-data">
+      <input type="file" name="file" accept=".docx" required />
+      <button type="submit">Traducir y descargar</button>
+    </form>
+  </body>
+</html>
